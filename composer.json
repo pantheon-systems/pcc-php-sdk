@@ -9,7 +9,7 @@
     "guzzlehttp/guzzle": "^7.9.3",
     "guzzlehttp/psr7": "^2.7.1",
     "guzzlehttp/promises": "^2.2.0",
-    "cfpinto/graphql": "v2.0.1",
+    "cfpinto/graphql": "v2.1.0",
     "erusev/parsedown": "^1.7"
   },
   "autoload": {
